@@ -1,0 +1,8 @@
+<svg width="200" height="60" viewBox="0 0 200 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Trophy cup top -->
+  <path d="M10 8 L10 28 Q10 38 20 38 L30 38 Q40 38 40 28 L40 8 Z" fill="#F0E547"/>
+  <!-- Trophy cup bottom/base -->
+  <ellipse cx="25" cy="48" rx="10" ry="6" fill="#F0E547"/>
+  <!-- Text: Tamtam -->
+  <text x="55" y="35" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#F0E547">Tamtam</text>
+</svg>

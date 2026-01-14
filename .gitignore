@@ -1,0 +1,43 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Environment files
+.env
+hubspot.config.yml
+
+# Data files - DO NOT COMMIT
+*.xlsx
+*.pdf
+*.csv
+
+# ChromaDB vector store (can be regenerated)
+chroma_db/
+
+# Markdown files except README
+SLIDES_PROMPT.md
+SLIDE_PROMPT.md
+*.md
+!README.md
+
+# Images and logos (except assets folder)
+*.jpeg
+*.png
+!assets/
+
+# Old/backup files
+*_old.py
+
+# Generated output files
+mirakl_*.xlsx
+
+# Misc folders
+tamtam/
+use case/
